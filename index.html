@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Shriram Multispeciality Dental Clinic | 10 Lac Premium Dental Experience Nanded</title>
+  <!-- SEO & meta for 10 lac website feel -->
+  <meta name="description" content="Shriram Multispeciality Dental Clinic – 10 Lac Rupees level advanced dental care in Nanded. Laser dentistry, implants, smile makeover, maxillofacial surgery. 5000+ happy patients.">
+  <meta name="keywords" content="dental implants nanded, laser dentist, smile makeover, maxillofacial surgery, premium dental clinic nanded, dental tourism, foreign patient care">
+  <meta name="author" content="Shriram Multispeciality Dental">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Shriram Multispeciality Dental | 10 Lac Premium Dental Experience">
+  <meta property="og:description" content="Advanced dental excellence in Nanded with 10+ years, 5000+ smiles, 98% success rate.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1588776814546-ec7e29bda9a8?w=1200">
+  <meta property="og:url" content="https://shriramdental.com">
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Schema markup for local business premium -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DentalClinic",
+    "name": "Shriram Multispeciality Dental Clinic",
+    "image": "https://images.unsplash.com/photo-1588776814546-ec7e29bda9a8?w=800",
+    "url": "https://shriramdental.com",
+    "telephone": "+91 98765 43210",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Near Vazirabad, Mill Gate Road",
+      "addressLocality": "Nanded",
+      "postalCode": "431606",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Su 09:00-20:00",
+    "priceRange": "₹₹₹",
+    "description": "Premium multispeciality dental clinic offering laser dentistry, implants, smile makeover, and maxillofacial surgery."
+  }
+  </script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #0a0c12;
+      color: #fff;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    /* cursor glow effect */
+    .cursor-glow {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(255, 122, 0, 0.2);
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      transition: transform 0.1s;
+      filter: blur(8px);
+    }
+
+    /* ===== MERGED NAVIGATION ===== */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 1.2rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      background: rgba(10, 12, 18, 0.85);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid rgba(255, 122, 0, 0.2);
+    }
+    .logo-container {
+      position: relative;
+      display: inline-block;
+    }
+    /* Transparent Shri Ram image behind logo */
+    .ram-bg {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 130px;            /* increased size as per simple version */
+      opacity: 0.12;           /* transparent effect */
+      z-index: 1;
+      pointer-events: none;
+      border-radius: 50%;      /* circular */
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #FF7A00, #FFB347);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      position: relative;
+      z-index: 2;
+      letter-spacing: -0.5px;
+    }
+    .logo span {
+      display: block;
+      font-size: 1rem;
+      font-weight: 400;
+      margin-top: 5px;
+      color: rgba(255,255,255,0.7);
+      -webkit-text-fill-color: rgba(255,255,255,0.7);
+    }
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+    }
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: 0.3s;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 5px;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #FF7A00;
+      color: #FF7A00;
+    }
+    .menu-toggle {
+      display: none;
+      font-size: 2rem;
+      color: #FF7A00;
+      cursor: pointer;
+    }
+
+    /* ===== HERO (10 lac style) ===== */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(135deg, rgba(0,0,0,0.85), rgba(0,0,0,0.6)), 
+                  url('https://images.unsplash.com/photo-1588776814546-ec7e29bda9a8?auto=format&w=1600') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+      position: relative;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 150px;
+      background: linear-gradient(to top, #0a0c12, transparent);
+    }
+    .hero-content {
+      max-width: 1000px;
+      z-index: 2;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 122, 0, 0.15);
+      border: 1px solid rgba(255, 122, 0, 0.5);
+      padding: 0.6rem 1.8rem;
+      border-radius: 60px;
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      margin-bottom: 2rem;
+      color: #FFB347;
+    }
+    .hero h1 {
+      font-size: clamp(3rem, 10vw, 6rem);
+      font-weight: 800;
+      line-height: 1.1;
+      background: linear-gradient(135deg, #fff, #FFB347);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1.5rem;
+    }
+    .hero p {
+      font-size: clamp(1.1rem, 3vw, 1.5rem);
+      max-width: 800px;
+      margin: 0 auto 2.5rem;
+      color: rgba(255,255,255,0.8);
+      font-weight: 300;
+    }
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 4rem;
+      margin-bottom: 2.5rem;
+    }
+    .stat-item h3 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #FF7A00;
+    }
+    .stat-item p {
+      font-size: 1rem;
+      margin: 0;
+      color: #ccc;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-primary, .btn-outline {
+      padding: 1.2rem 3rem;
+      border-radius: 60px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s;
+      font-size: 1.1rem;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: #FF7A00;
+      color: #000;
+      box-shadow: 0 15px 30px rgba(255, 122, 0, 0.3);
+    }
+    .btn-primary:hover {
+      background: #ff9447;
+      transform: translateY(-5px);
+      box-shadow: 0 25px 40px rgba(255, 122, 0, 0.5);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #FF7A00;
+      color: #FF7A00;
+    }
+    .btn-outline:hover {
+      background: #FF7A00;
+      color: #000;
+      transform: translateY(-5px);
+    }
+
+    /* ===== SECTIONS (premium) ===== */
+    .section {
+      padding: 100px 5%;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .section-subtitle {
+      color: #FF7A00;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+    .section-header h2 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 700;
+      background: linear-gradient(135deg, #fff, #FFB347);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* services grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 50px;
+    }
+    .service-card {
+      background: #14181f;
+      border-radius: 30px;
+      padding: 40px 30px;
+      transition: all 0.4s;
+      border: 1px solid rgba(255,122,0,0.1);
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 5px;
+      background: linear-gradient(90deg, #FF7A00, #FFB347);
+      transform: translateX(-100%);
+      transition: transform 0.6s;
+    }
+    .service-card:hover::before {
+      transform: translateX(0);
+    }
+    .service-card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 30px 50px rgba(255,122,0,0.2);
+      border-color: #FF7A00;
+    }
+    .service-icon {
+      width: 80px;
+      height: 80px;
+      background: rgba(255,122,0,0.1);
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      color: #FF7A00;
+      margin-bottom: 30px;
+    }
+    .service-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #FFB347;
+    }
+    .service-card p {
+      color: #aaa;
+      line-height: 1.7;
+    }
+
+    /* stats premium */
+    .stats-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 40px;
+      background: #14181f;
+      border-radius: 60px;
+      padding: 50px 30px;
+      margin: 80px 0;
+      border: 1px solid rgba(255,122,0,0.2);
+    }
+    .stat-block {
+      text-align: center;
+    }
+    .stat-block h2 {
+      font-size: 4rem;
+      font-weight: 800;
+      color: #FF7A00;
+    }
+    .stat-block p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    /* video gallery */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin: 60px 0;
+    }
+    .video-card {
+      border-radius: 30px;
+      overflow: hidden;
+      height: 250px;
+      position: relative;
+      cursor: pointer;
+    }
+    .video-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.5s;
+    }
+    .video-card:hover img {
+      transform: scale(1.1);
+    }
+    .video-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      color: #FF7A00;
+    }
+
+    /* photo gallery */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin: 40px 0;
+    }
+    .photo-item {
+      border-radius: 25px;
+      overflow: hidden;
+      height: 280px;
+    }
+    .photo-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.5s;
+    }
+    .photo-item:hover img {
+      transform: scale(1.08);
+    }
+
+    /* review portal */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin: 50px 0;
+    }
+    .review-card {
+      background: #14181f;
+      border-radius: 30px;
+      padding: 30px;
+      border: 1px solid rgba(255,122,0,0.2);
+    }
+    .review-header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    .review-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 30px;
+      background: #FF7A00;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+    .review-stars {
+      color: #FFB347;
+      font-size: 1.2rem;
+      margin-top: 5px;
+    }
+    .review-text {
+      font-style: italic;
+      color: #ccc;
+    }
+
+    /* appointment form premium */
+    .appointment-panel {
+      background: #14181f;
+      border-radius: 60px;
+      padding: 60px;
+      border: 1px solid rgba(255,122,0,0.2);
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 25px;
+    }
+    .input-group {
+      display: flex;
+      flex-direction: column;
+    }
+    .input-group label {
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+      color: #FFB347;
+    }
+    .input-group input, .input-group select, .input-group textarea {
+      background: #0e1117;
+      border: 1px solid #333;
+      padding: 15px 20px;
+      border-radius: 50px;
+      color: white;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+    .input-group input:focus, .input-group select:focus, .input-group textarea:focus {
+      border-color: #FF7A00;
+      outline: none;
+    }
+    .btn-full {
+      grid-column: span 2;
+      background: #FF7A00;
+      color: #000;
+      padding: 18px;
+      border: none;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1.3rem;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+    .btn-full:hover {
+      background: #ff9447;
+      transform: scale(1.02);
+    }
+
+    /* contact */
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 50px;
+      background: #14181f;
+      border-radius: 60px;
+      padding: 50px;
+    }
+    .contact-info {
+      flex: 1 1 300px;
+    }
+    .info-item {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 30px;
+      align-items: center;
+    }
+    .info-item i {
+      width: 50px;
+      height: 50px;
+      background: rgba(255,122,0,0.1);
+      border-radius: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FF7A00;
+      font-size: 1.3rem;
+    }
+    .map-wrap {
+      flex: 2 1 400px;
+      border-radius: 40px;
+      overflow: hidden;
+    }
+    .map-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 300px;
+    }
+
+    /* footer */
+    footer {
+      background: #07090e;
+      padding: 60px 5% 30px;
+      border-radius: 60px 60px 0 0;
+      margin-top: 100px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+      gap: 40px;
+    }
+    .footer-col h3 {
+      color: #FFB347;
+      margin-bottom: 25px;
+    }
+    .footer-col p, .footer-col a {
+      color: #aaa;
+      text-decoration: none;
+      line-height: 2;
+    }
+    .social-icons {
+      display: flex;
+      gap: 20px;
+      font-size: 2rem;
+    }
+    .social-icons i {
+      color: #FF7A00;
+      transition: 0.3s;
+    }
+    .social-icons i:hover {
+      color: #ffb347;
+    }
+    .footer-bottom {
+      text-align: center;
+      margin-top: 50px;
+      padding-top: 30px;
+      border-top: 1px solid #222;
+      color: #666;
+    }
+
+    /* floating buttons */
+    .float-buttons {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      z-index: 99;
+    }
+    .float-buttons a {
+      width: 60px;
+      height: 60px;
+      background: #FF7A00;
+      border-radius: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: #000;
+      box-shadow: 0 10px 25px rgba(255,122,0,0.4);
+      transition: 0.3s;
+    }
+    .float-buttons a:hover {
+      transform: scale(1.15);
+      background: #ffb347;
+    }
+
+    /* mobile responsiveness */
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      .hero-stats {
+        flex-direction: column;
+        gap: 20px;
+      }
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .btn-full {
+        grid-column: span 1;
+      }
+      .ram-bg {
+        width: 100px;  /* adjusted for mobile */
+      }
+      .logo {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- premium cursor effect -->
+  <div class="cursor-glow"></div>
+
+  <!-- MERGED NAVIGATION: Shri Ram image behind logo -->
+  <nav>
+    <div class="logo-container">
+      <!-- Transparent Shri Ram image - replace 'download.jpg' with your actual image file -->
+      <img src="download.jpg" class="ram-bg" alt="Shriram Logo">
+      <div class="logo">
+        Shriram
+        <span>Multispeciality Dental Clinic</span>
+      </div>
+    </div>
+    <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#appointment">Appointment</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO with 10 lac feel -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-crown"></i> PREMIUM DENTAL EXPERIENCE NANDED</div>
+      <h1>10 Lac Rupees <br>Dental Excellence</h1>
+      <p>Advanced laser dentistry, dental implants, smile makeovers & maxillofacial surgery. 5000+ international standard treatments.</p>
+      <div class="hero-stats">
+        <div class="stat-item"><h3>10+</h3><p>Years</p></div>
+        <div class="stat-item"><h3>5000+</h3><p>Smiles</p></div>
+        <div class="stat-item"><h3>98%</h3><p>Success</p></div>
+      </div>
+      <div class="hero-btns">
+        <a href="#appointment" class="btn-primary"><i class="fas fa-calendar-check"></i> VIP Consultation</a>
+        <a href="#services" class="btn-outline"><i class="fas fa-play"></i> Explore</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES with premium cards -->
+  <section class="section" id="services">
+    <div class="section-header">
+      <div class="section-subtitle">Excellence in care</div>
+      <h2>Our Specialities</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-icon"><i class="fas fa-laser"></i></div><h3>Laser Dentistry</h3><p>Minimally invasive, painless procedures using advanced diode & CO2 lasers.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-tooth"></i></div><h3>Dental Implants</h3><p>Permanent, natural-looking zirconia & titanium implants with 98% success.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-smile"></i></div><h3>Smile Makeover</h3><p>Digital smile design, veneers, teeth whitening for that perfect smile.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-bone"></i></div><h3>Maxillofacial Surgery</h3><p>Expert surgical solutions for complex jaw & facial conditions.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-gem"></i></div><h3>Dental Jewellery</h3><p>Tooth gems, crystals – exclusive designs for a sparkling smile.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-globe"></i></div><h3>Dental Tourism</h3><p>End-to-end assistance for foreign patients: travel, stay, treatment.</p></div>
+    </div>
+
+    <!-- stats container -->
+    <div class="stats-container">
+      <div class="stat-block"><h2>10+</h2><p>Years Excellence</p></div>
+      <div class="stat-block"><h2>5000+</h2><p>Happy Patients</p></div>
+      <div class="stat-block"><h2>98%</h2><p>Success Rate</p></div>
+      <div class="stat-block"><h2>15+</h2><p>Specialists</p></div>
+    </div>
+  </section>
+
+  <!-- VIDEO GALLERY (premium reel) -->
+  <section class="section" id="videos">
+    <div class="section-header">
+      <div class="section-subtitle">visual journey</div>
+      <h2>Clinic & Procedures</h2>
+    </div>
+    <div class="video-grid">
+      <div class="video-card"><img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=600&fit=crop" alt="laser treatment"><div class="video-overlay"><i class="fas fa-play-circle"></i></div></div>
+      <div class="video-card"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&h=600&fit=crop" alt="clinic tour"><div class="video-overlay"><i class="fas fa-play-circle"></i></div></div>
+      <div class="video-card"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&h=600&fit=crop" alt="testimonial"><div class="video-overlay"><i class="fas fa-play-circle"></i></div></div>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY -->
+  <section class="section" id="gallery">
+    <div class="section-header">
+      <div class="section-subtitle">digital moments</div>
+      <h2>Premium Clinic Gallery</h2>
+    </div>
+    <div class="photo-grid">
+      <div class="photo-item"><img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&h=800&fit=crop" alt="treatment room"></div>
+      <div class="photo-item"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&h=800&fit=crop" alt="reception"></div>
+      <div class="photo-item"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800&h=800&fit=crop" alt="sterilization"></div>
+      <div class="photo-item"><img src="https://images.unsplash.com/photo-1631619847932-3f8c5a9c6d6f?w=800&h=800&fit=crop" alt="cbct"></div>
+      <div class="photo-item"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=800&h=800&fit=crop" alt="doctor"></div>
+      <div class="photo-item"><img src="https://images.unsplash.com/photo-1588776814546-ec7e29bda9a8?w=800&h=800&fit=crop" alt="clinic"></div>
+    </div>
+  </section>
+
+  <!-- REVIEW PORTAL -->
+  <section class="section" id="reviews">
+    <div class="section-header">
+      <div class="section-subtitle">patient stories</div>
+      <h2>What They Say</h2>
+    </div>
+    <div class="reviews-grid" id="reviewContainer">
+      <div class="review-card"><div class="review-header"><div class="review-avatar">P</div><div><strong>Priya K.</strong><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div><p class="review-text">"Laser dentistry was absolutely painless. The clinic feels like a 5-star hotel."</p></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar">A</div><div><strong>Ahmed (Dubai)</strong><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div><p class="review-text">"Dental tourism package was seamless. Airport pickup & world-class implants."</p></div>
+      <div class="review-card"><div class="review-header"><div class="review-avatar">N</div><div><strong>Neha G.</strong><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div></div></div><p class="review-text">"Got dental jewellery – so trendy! Staff very friendly."</p></div>
+    </div>
+    <!-- add review form -->
+    <div style="margin-top: 60px; background: #14181f; border-radius: 60px; padding: 40px;">
+      <h3 style="color: #FFB347; margin-bottom: 30px; font-size: 2rem;">Share Your Experience</h3>
+      <div class="form-grid">
+        <div class="input-group"><label>Name</label><input type="text" id="reviewerName" placeholder="Your name"></div>
+        <div class="input-group"><label>Rating</label><select id="reviewRating"><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option></select></div>
+        <div class="input-group" style="grid-column: span 2;"><label>Review</label><textarea id="reviewText" rows="3"></textarea></div>
+      </div>
+      <button class="btn-full" onclick="addReview()">Post Review</button>
+    </div>
+  </section>
+
+  <!-- APPOINTMENT -->
+  <section class="section" id="appointment">
+    <div class="section-header">
+      <div class="section-subtitle">reserve your visit</div>
+      <h2>VIP Consultation</h2>
+    </div>
+    <div class="appointment-panel">
+      <form>
+        <div class="form-grid">
+          <div class="input-group"><label>Full name</label><input type="text" placeholder="e.g. Rajesh Sharma"></div>
+          <div class="input-group"><label>Mobile</label><input type="tel" placeholder="+91 98765 4321"></div>
+          <div class="input-group"><label>Preferred date</label><input type="date"></div>
+          <div class="input-group"><label>Service</label><select><option>Laser Dentistry</option><option>Dental Implants</option><option>Smile Makeover</option><option>Dental Tourism</option></select></div>
+          <div class="input-group" style="grid-column: span 2;"><label>Message</label><textarea rows="3"></textarea></div>
+        </div>
+        <button class="btn-full">Confirm VIP Appointment</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-header">
+      <div class="section-subtitle">get in touch</div>
+      <h2>Visit Our Clinic</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="info-item"><i class="fas fa-map-pin"></i><div><strong>Opposite Deepak Lodge, Mill Gate Road</strong><br>Vazirabad, Nanded – 431606</div></div>
+        <div class="info-item"><i class="fas fa-phone-alt"></i><div><strong>Emergency / Appointment</strong><br>+91 98765 43210</div></div>
+        <div class="info-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><br>care@shriramdental.com</div></div>
+        <div class="info-item"><i class="fas fa-clock"></i><div><strong>Hours</strong><br>Mon–Sun 9:00 AM – 8:00 PM</div></div>
+      </div>
+      <div class="map-wrap">
+        <iframe src="https://maps.google.com/maps?q=Vazirabad%20Mill%20Gate%20Road%20Nanded&output=embed" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col"><h3>Shriram Dental</h3><p>Premium multispeciality dental clinic in Nanded. Laser, implants, smile makeover & dental tourism.</p></div>
+      <div class="footer-col"><h3>Quick Links</h3><p><a href="#services">Services</a><br><a href="#gallery">Gallery</a><br><a href="#reviews">Reviews</a></p></div>
+      <div class="footer-col"><h3>Contact</h3><p>+91 98765 43210<br>Vazirabad, Nanded<br>care@shriramdental.com</p></div>
+      <div class="footer-col"><h3>Social</h3><div class="social-icons"><i class="fab fa-instagram"></i><i class="fab fa-facebook"></i><i class="fab fa-linkedin"></i></div></div>
+    </div>
+    <div class="footer-bottom">© 2026 Shri
